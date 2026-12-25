@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ahmed Elsayed Ezzat — Activities &amp; Certificates</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 8.5mm 13mm 8.5mm 13mm;
+  }
+  @page cert {
+    size: A4 landscape;
+    margin: 12mm 14mm 12mm 14mm;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "DejaVu Sans", Arial, Helvetica, sans-serif;
+    color: #161b2e;
+    background: #ffffff;
+    line-height: 1.28;
+    font-size: 8.85pt;
+  }
+  a { color: #1e293b; text-decoration: none; }
+
+  .cover {
+    display: flex;
+    flex-direction: column;
+    height: 277mm;
+    position: relative;
+  }
+  .top-banner {
+    background: #111318;
+    color: #eef0f6;
+    padding: 9px 16px;
+    border-radius: 9px;
+    border-bottom: 4px solid #334155;
+    margin-bottom: 6px;
+  }
+  .top-banner h1 {
+    margin: 0 0 2px 0;
+    font-size: 15.6pt;
+    letter-spacing: 0.01em;
+    color: #ffffff;
+  }
+  .top-banner .meta {
+    margin: 0;
+    font-size: 8.6pt;
+    color: #c7d0e0;
+  }
+  .top-banner .meta strong { color: #e2e8f0; }
+
+  .card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 5.5px 12px;
+    margin-bottom: 6px;
+  }
+  .links-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8.55pt;
+  }
+  .links-table td {
+    padding: 1.4px 4px;
+    vertical-align: middle;
+  }
+  .links-table td.lbl {
+    width: 82px;
+    font-weight: 700;
+    color: #111420;
+  }
+
+  h2 {
+    margin: 7px 0 3.5px 0;
+    font-size: 10.6pt;
+    color: #111420;
+    border-left: 4px solid #334155;
+    padding-left: 8px;
+  }
+  h3 {
+    margin: 3px 0 2px 0;
+    font-size: 8.65pt;
+    color: #2b344d;
+  }
+  ul {
+    margin: 2px 0 5.5px 0;
+    padding-left: 17px;
+  }
+  li {
+    margin-bottom: 2.3px;
+    font-size: 8.45pt;
+  }
+  .sub-note {
+    color: #4f5b75;
+    font-size: 8.3pt;
+  }
+
+  .proj-grid {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 6px 6px;
+    margin: 1px -6px 0 -6px;
+    table-layout: fixed;
+  }
+  .proj-grid td {
+    width: 33.33%;
+    vertical-align: top;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-top: 3px solid #334155;
+    border-radius: 6px;
+    padding: 5.5px 7.5px;
+  }
+  .proj-grid td.accent-orange { border-top-color: #334155; }
+  .proj-grid td.accent-purple { border-top-color: #475569; }
+  .proj-grid td.accent-teal   { border-top-color: #64748b; }
+  .proj-grid .p-title {
+    font-weight: 700;
+    font-size: 8.95pt;
+    color: #111420;
+    margin: 0 0 1.5px 0;
+  }
+  .proj-grid .p-repo {
+    font-size: 7.25pt;
+    color: #1e293b;
+    margin: 0 0 2.5px 0;
+    word-break: break-all;
+  }
+  .proj-grid .p-desc {
+    margin: 0;
+    font-size: 7.45pt;
+    color: #3f4a63;
+    line-height: 1.26;
+  }
+
+  .skills-bar {
+    margin-top: 8px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #334155;
+    border-radius: 6px;
+    padding: 7px 11px;
+    font-size: 8.1pt;
+    color: #2b344d;
+    line-height: 1.40;
+  }
+  .skills-bar strong { color: #111420; }
+
+  .p1-footer {
+    margin-top: auto;
+    padding-top: 5px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 8.1pt;
+    color: #616d86;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .cert-page {
+    page: cert;
+    page-break-before: always;
+    position: relative;
+    height: 184mm;
+  }
+  .cert-header {
+    border-bottom: 2px solid #334155;
+    padding-bottom: 6px;
+    margin-bottom: 9px;
+  }
+  .cert-header .title {
+    margin: 0;
+    font-size: 13pt;
+    font-weight: 700;
+    color: #111420;
+  }
+  .cert-header .sub {
+    margin: 2px 0 0 0;
+    font-size: 8.7pt;
+    color: #55617a;
+  }
+  .cert-img-wrap {
+    display: block;
+    width: 100%;
+    height: 150mm;
+    line-height: 150mm;
+    text-align: center;
+    margin-top: 2mm;
+  }
+  .cert-img-wrap img {
+    max-width: 266mm;
+    max-height: 148mm;
+    width: auto;
+    height: auto;
+    vertical-align: middle;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+  }
+  .cert-footer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding-top: 6px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 8.5pt;
+    color: #616d86;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  @media print {
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    a { color: #1e293b; }
+  }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="top-banner">
+    <h1>Ahmed Elsayed Ezzat &nbsp;|&nbsp; ID 25030214 &nbsp;|&nbsp; Level 2</h1>
+    <p class="meta">B.Sc. Computer Science &middot; Faculty of Computers &amp; Information Technology (FCIT) &middot; <strong>Innovation University</strong></p>
+  </div>
+
+  <div class="card">
+    <table class="links-table">
+      <tr>
+        <td class="lbl">Portfolio</td>
+        <td><a href="https://ahmedelsaed633726-spec.github.io/">https://ahmedelsaed633726-spec.github.io/</a></td>
+      </tr>
+      <tr>
+        <td class="lbl">GitHub</td>
+        <td><a href="https://github.com/ahmedelsaed633726-spec">https://github.com/ahmedelsaed633726-spec</a></td>
+      </tr>
+      <tr>
+        <td class="lbl">LinkedIn</td>
+        <td><a href="https://www.linkedin.com/in/ahmed-elsayed-1925b8388">https://www.linkedin.com/in/ahmed-elsayed-1925b8388</a></td>
+      </tr>
+      <tr>
+        <td class="lbl">Codeforces</td>
+        <td><a href="https://codeforces.com/profile/Coder118207">https://codeforces.com/profile/Coder118207</a></td>
+      </tr>
+      <tr>
+        <td class="lbl">Email</td>
+        <td><a href="mailto:ahmedelsaed633726@gmail.com">ahmedelsaed633726@gmail.com</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <h2>Activities and Certificates</h2>
+
+  <h3>Attached Certificates (Pages 2&ndash;6)</h3>
+  <ul>
+    <li><strong>IEEE IU Student Branch &amp; IEEE Young Professionals Egypt (TEP 2026)</strong> &mdash; Certificate of Appreciation <span class="sub-note">(Page 2)</span></li>
+    <li><strong>IEEE IU Student Branch in collaboration with MSI</strong> &mdash; Certificate of Appreciation <span class="sub-note">(Page 3)</span></li>
+    <li><strong>Green Innovation Club, Level 1: From Waste to Wealth</strong> &mdash; Certificate of Completion, 20 training hours <span class="sub-note">(Page 4)</span></li>
+    <li><strong>FCIT 3rd Course Project Fair (First Term 2026&ndash;2027)</strong> &mdash; Certificate of Participation, 22 December 2026 <span class="sub-note">(Page 5)</span></li>
+    <li><strong>EF Hult Prize at Innovation University (Team Qeshraya)</strong> &mdash; Certificate of Recognition, 23 December 2026 <span class="sub-note">(Page 6)</span></li>
+  </ul>
+
+  <h3>Student Branches, Hackathons &amp; Events (2026)</h3>
+  <ul>
+    <li><strong>3rd Course Project Fair (FCIT, Innovation University)</strong> &mdash; Project presenter, First Term 2026&ndash;2027 (22 Dec 2026)</li>
+    <li><strong>IEEE Innovation University Student Branch</strong> &mdash; Logistics Committee Member</li>
+    <li><strong>NASA Space Apps Cairo 2026</strong> &mdash; Team ICON participant (<em>TerraAnalog</em> web platform)</li>
+    <li><strong>Enactus &amp; EF Hult Prize 2027</strong> &mdash; Team Qeshraya (agricultural sustainability &amp; entrepreneurship bootcamp)</li>
+    <li><strong>ICPC Training Program</strong> &mdash; Group 1 &amp; Season 2 (C++ competitive programming)</li>
+    <li><strong>Al-Khawarizmi Tour 2026 (AKT26)</strong> &mdash; HPC, AI &amp; Quantum Computing conference, AUC Tahrir Campus (28 Nov 2026)</li>
+  </ul>
+
+  <h2>GitHub Repositories &amp; Featured Projects</h2>
+  <table class="proj-grid">
+    <tr>
+      <td class="accent-orange">
+        <p class="p-title">SWAN (CF216)</p>
+        <p class="p-repo"><a href="https://github.com/ahmedelsaed633726-spec/SWAN">github.com/.../SWAN</a></p>
+        <p class="p-desc">C++ Windows desktop assistant &amp; spatial file manager using custom graphs, tries, hash tables, heaps, stacks, and SFML/OpenGL HUD.</p>
+      </td>
+      <td class="accent-purple">
+        <p class="p-title">MIPS SoC (CF225)</p>
+        <p class="p-repo"><a href="https://github.com/ahmedelsaed633726-spec/MIIPS-SOC">github.com/.../MIIPS-SOC</a></p>
+        <p class="p-desc">Secure 5-stage pipelined VHDL SoC with MPU, DMA Engine, timer IRQ, and C++ assembler/analyzer in Xilinx ISE 14.7.</p>
+      </td>
+      <td class="accent-teal">
+        <p class="p-title">TerraAnalog</p>
+        <p class="p-repo"><a href="https://github.com/areejbahaa33-code/TerraAnalog">github.com/areejbahaa33-code/TerraAnalog</a></p>
+        <p class="p-desc">NASA Space Apps Cairo 2026 bilingual web app identifying Earth analogs for permanent Moon and Mars bases.</p>
+      </td>
+    </tr>
+    <tr>
+      <td class="accent-orange">
+        <p class="p-title">Project Management &mdash; SWAN</p>
+        <p class="p-repo"><a href="https://github.com/ahmedelsaed633726-spec/Project-Management-SWAN-">github.com/.../Project-Management-SWAN-</a></p>
+        <p class="p-desc">Primavera P6 software PM schedule (<em>Swan_A</em>): WBS, milestones M1&ndash;M8, labor resources (SWAN-01&ndash;06), and Total Float tracking.</p>
+      </td>
+      <td class="accent-purple">
+        <p class="p-title">PaS (Python &amp; MATLAB)</p>
+        <p class="p-repo"><a href="https://github.com/ahmedelsaed633726-spec/PaS">github.com/.../PaS</a></p>
+        <p class="p-desc">Python-linked MATLAB project connecting Python scripting with MATLAB scientific computation workflows.</p>
+      </td>
+      <td class="accent-teal">
+        <p class="p-title">M3 (MATLAB)</p>
+        <p class="p-repo"><a href="https://github.com/ahmedelsaed633726-spec/M3">github.com/.../M3</a></p>
+        <p class="p-desc">MATLAB engineering modeling and simulation repository built as part of university coursework.</p>
+      </td>
+    </tr>
+  </table>
+
+  <div class="skills-bar">
+    <strong>Core Stack:</strong> C++, VHDL, Python, MATLAB, SQL, C# &nbsp;|&nbsp;
+    <strong>Tools:</strong> Git/GitHub, Visual Studio, VS Code, Xilinx ISE 14.7, Vivado, Arduino IDE, Tinkercad, Primavera P6, ClickUp<br>
+    <strong>Additional Builds:</strong> Qeshraya (Enactus / Hult Prize biopesticide capsules) &middot; OnePieceBirds (C++ SFML/Box2D + Arduino Leonardo Joystick) &middot; 6-Digit AVR Digital Clock (direct AVR registers)
+  </div>
+
+  <div class="p1-footer">
+    <span>Ahmed Elsayed Ezzat &middot; Innovation University (FCIT)</span>
+    <span>Page 1 of 6</span>
+  </div>
+</div>
+
+<!-- PAGE 2: IEEE IU SB & IEEE YP Egypt (TEP 2026) -->
+<div class="cert-page">
+  <div class="cert-header">
+    <p class="title">IEEE IU Student Branch &amp; IEEE Young Professionals Egypt (TEP 2026) &mdash; Certificate of Appreciation</p>
+    <p class="sub">Innovation University &middot; IEEE Egypt Section &middot; 2026</p>
+  </div>
+  <div class="cert-img-wrap">
+    <img src="./assets/cert_ieee_tep2026.jpg" alt="IEEE IU SB and YP Egypt TEP 2026 Certificate">
+  </div>
+  <div class="cert-footer">
+    <span>Ahmed Elsayed Ezzat &middot; ID 25030214</span>
+    <span>Page 2 of 6</span>
+  </div>
+</div>
+
+<!-- PAGE 3: IEEE IU SB x MSI -->
+<div class="cert-page">
+  <div class="cert-header">
+    <p class="title">IEEE IU Student Branch in collaboration with MSI &mdash; Certificate of Appreciation</p>
+    <p class="sub">Faculty of Computers and Information Technology (FCIT) &middot; Innovation University &middot; 2026</p>
+  </div>
+  <div class="cert-img-wrap">
+    <img src="./assets/cert_ieee_msi.jpg" alt="IEEE IU SB with MSI Certificate">
+  </div>
+  <div class="cert-footer">
+    <span>Ahmed Elsayed Ezzat &middot; ID 25030214</span>
+    <span>Page 3 of 6</span>
+  </div>
+</div>
+
+<!-- PAGE 4: Green Innovation Club Level 1 -->
+<div class="cert-page">
+  <div class="cert-header">
+    <p class="title">Green Innovation Club, Level 1: From Waste to Wealth &mdash; Certificate of Completion</p>
+    <p class="sub">Innovation University &middot; 20 training hours &middot; Supervised by Dr. Kareem Hossam</p>
+  </div>
+  <div class="cert-img-wrap">
+    <img src="./assets/cert_green_innovation_l1.jpg" alt="Green Innovation Club Level 1 Certificate">
+  </div>
+  <div class="cert-footer">
+    <span>Ahmed Elsayed Ezzat &middot; ID 25030214</span>
+    <span>Page 4 of 6</span>
+  </div>
+</div>
+
+<!-- PAGE 5: 3rd Course Project Fair -->
+<div class="cert-page">
+  <div class="cert-header">
+    <p class="title">3rd Course Project Fair (First Term 2026&ndash;2027) &mdash; Certificate of Participation</p>
+    <p class="sub">Faculty of Computers and Information Technology (FCIT) &middot; Innovation University &middot; Signed by Prof. Lamiaa Elrefaie (Dean) &middot; 22 December 2026</p>
+  </div>
+  <div class="cert-img-wrap">
+    <img src="./assets/cert_project_fair.jpg" alt="FCIT 3rd Course Project Fair Certificate">
+  </div>
+  <div class="cert-footer">
+    <span>Ahmed Elsayed Ezzat &middot; ID 25030214</span>
+    <span>Page 5 of 6</span>
+  </div>
+</div>
+
+<!-- PAGE 6: EF Hult Prize (Team Qeshraya) -->
+<div class="cert-page">
+  <div class="cert-header">
+    <p class="title">EF Hult Prize at Innovation University (Team Qeshraya) &mdash; Certificate of Recognition</p>
+    <p class="sub">Signed by Lori van Dam (CEO, EF Hult Prize Foundation) &amp; Nour eldien Ayad (Campus Director, IU) &middot; 23 December 2026</p>
+  </div>
+  <div class="cert-img-wrap">
+    <img src="./assets/cert_hult_prize.jpg" alt="EF Hult Prize Certificate - Qeshraya">
+  </div>
+  <div class="cert-footer">
+    <span>Ahmed Elsayed Ezzat &middot; ID 25030214</span>
+    <span>Page 6 of 6</span>
+  </div>
+</div>
+
+</body>
+</html>
